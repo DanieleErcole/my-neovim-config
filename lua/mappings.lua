@@ -22,6 +22,10 @@ map("n", "<leader>dd", function()
     fn.cursor(fn.line("."), col)
 end, { desc = "[D]uplicate line keeping the cursor position" })
 
+map("n", "<leader>ca", function()
+    vim.lsp.buf.code_action()
+end, { desc = "LSP [C]ode [A]ction" })
+
 -- Move around splits
 map("n", "<leader>wh", "<C-w>h", { desc = "Switch [W]indow left" })
 map("n", "<leader>wj", "<C-w>j", { desc = "Switch [W]indow right" })
