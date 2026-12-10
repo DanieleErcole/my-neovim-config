@@ -27,20 +27,20 @@ autocmd("TextYankPost", {
 
 -- Remove whitespace on save
 autocmd("BufWritePre", {
-    pattern = "",
+    -- pattern = "",
     command = ":%s/\\s\\+$//e",
 })
 
 -- Auto format on save using the attached (optionally filtered) language servere clients
 -- https://neovim.io/doc/user/lsp.html#vim.lsp.buf.format()
 autocmd("BufWritePre", {
-    pattern = "",
+    -- pattern = "",
     command = ":silent lua vim.lsp.buf.format()",
 })
 
 -- Don"t auto commenting new lines
 autocmd("BufEnter", {
-    pattern = "",
+    -- pattern = "",
     command = "set fo-=c fo-=r fo-=o",
 })
 
