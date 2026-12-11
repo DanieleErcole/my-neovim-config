@@ -26,6 +26,11 @@ map("n", "<leader>ca", function()
     vim.lsp.buf.code_action()
 end, { desc = "LSP [C]ode [A]ction" })
 
+-- Search and replace
+map("n", "<leader>sr", ":%s/<C-r><C-w>//g<Left><Left>",
+    { desc = "[S]earch and [R]eplace occurences of current word" })
+map("x", "<leader>sr", [[:s///g<Left><Left><Left>]], { desc = "[S]earch and [R]eplace inside selection" })
+
 -- Move around splits
 map("n", "<leader>wh", "<C-w>h", { desc = "Switch [W]indow left" })
 map("n", "<leader>wj", "<C-w>j", { desc = "Switch [W]indow right" })
@@ -63,7 +68,7 @@ map("n", "<leader>ss", builtin.builtin, { desc = "[S]earch [S]elect Telescope" }
 map("n", "<leader>sw", builtin.grep_string, { desc = "[S]earch current [W]ord" })
 map("n", "<leader>sg", builtin.live_grep, { desc = "[S]earch by [G]rep" })
 map("n", "<leader>sd", builtin.diagnostics, { desc = "[S]earch [D]iagnostics" })
-map("n", "<leader>sr", builtin.resume, { desc = "[S]earch [R]esume" })
+-- map("n", "<leader>sr", builtin.resume, { desc = "[S]earch [R]esume" })
 map("n", "<leader>sc", builtin.git_commits, { desc = "[S]earch git commits" })
 map("n", "<leader>s.", builtin.oldfiles, { desc = '[S]earch Recent Files ("." for repeat)' })
 map("n", "<leader><leader>", builtin.buffers, { desc = "[ ] Find existing buffers" })
