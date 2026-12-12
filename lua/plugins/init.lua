@@ -24,17 +24,6 @@ local builtin_plugins = {
             MiniMisc.setup_termbg_sync()
         end,
     },
-    {
-        "nvim-tree/nvim-tree.lua",
-        version = "*",
-        lazy = false,
-        dependencies = {
-            "nvim-tree/nvim-web-devicons",
-        },
-        config = function()
-            require("nvim-tree").setup()
-        end,
-    },
     -- Formatter
     -- Lightweight yet powerful formatter plugin for Neovim
     {
