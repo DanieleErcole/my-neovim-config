@@ -133,7 +133,7 @@ o.termguicolors = true -- enable 24-bit RGB colors
 local undodir = vim.fn.stdpath("data") .. "/undo"
 o.undofile = true -- enable persistent undo
 o.undodir = undodir
-o.undolevels = 1000
+o.undolevels = 200
 o.undoreload = 10000
 
 -- fold
